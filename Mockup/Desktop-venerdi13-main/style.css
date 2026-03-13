@@ -1,0 +1,283 @@
+/* Your styles here */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+  margin:0 auto;
+    background-color:#D8D2DE ;
+    max-width: 1800px;
+    padding:0 20px;
+ 
+}
+
+
+
+
+.imgprincipale{
+    height:40px;
+background-color: #02162a;
+padding-left:10px;
+margin-top: 0;
+padding-bottom: 15px;
+width: 1800px;
+}
+.imgprincipale img {
+    margin-top: 4px;
+    padding: 2px 8px 0px 6px;
+    height: 50px;}
+  
+
+ .navbar {
+height:39px;
+background:#232F3E;
+padding-left:20px;
+margin-left: 0;
+margin-right: 0;
+box-sizing: border-box;
+width: 1800px;
+}
+
+.navbar div{
+display:inline-block;
+color:white;
+padding:8px 12px;
+font-size:14px;
+margin: 5px 6px 6px;
+cursor: pointer;
+
+}
+
+
+
+.navbar a{
+    text-decoration: none;
+    color:white;
+   
+    
+}
+.holiday {
+    text-align: center;
+    color: white;
+    background-color:#DC5B09 ;
+    margin-top: 30px;
+    padding:10px;
+    padding-right: 9px;
+    margin-left: 30px;
+    margin-right: 30px;
+    width: 1800px;
+}
+
+#titolo{
+   background-color: #2F6E60;
+   text-align: center;
+   color:white;
+   font-size: 35px;
+   margin-top: 0;
+   padding: 0;
+   font-weight: bold;
+   width: 1800px;
+
+}
+#titolo p{
+    font-size: 20px;
+    padding-top: 2%;
+    font-weight: bold;
+}
+
+.fotosix {
+ margin-left: 30px;
+    margin-right: 30px;
+    padding-right: 20%;
+     width: 1800px;
+    height:150px;
+margin-bottom: 0;
+
+}
+.fotodex{
+     margin-left: 30px;
+    margin-right: 30px;
+     width: 1800px;
+    height:150px;
+    margin-top: 0;
+    
+}
+.fotosix img{
+   
+    height:150px;
+  width: 1800px;
+}
+.fotodex img{
+  width: 1800px;
+    height:150px
+}
+.holiday {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+#titolo {
+     margin-left: 30px;
+    margin-right: 30px;
+    margin-bottom: 0;
+    margin-top: 0;
+    
+}
+
+#whiteback {
+    background-color: white;
+        margin-left: 30px;
+    margin-top: 30px;
+    padding-top: 0;
+    margin-bottom: 0;
+    width: 1800px;
+}
+
+.shop a {
+text-decoration: none;
+ color: #0c023f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+
+.divshop {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 20px;
+    padding-top: 3%;
+
+}
+
+.shop {
+    display:inline-block;
+    vertical-align: middle;
+      font-size: 18px;
+    margin-left: 20px;
+    margin-top: 20px;
+    padding-top: 3%;
+     
+}
+
+.sezionefoto {
+    background-color: white;
+      margin-left: 30px;
+    margin-top: 0;
+    width: 1800px;
+    padding-top: 0;
+   
+}
+
+.sezionefoto div{
+       display: inline-block;
+    margin-right: 80px;
+    margin-left: 5px;
+    margin-top: 20px;
+    margin-left: 30px;
+   
+}
+
+.sezionefoto img{
+    height: 350px;
+    width: 300px;
+    border-radius: 10%;
+    margin-bottom: 50px;
+}
+.mainpic img {
+       margin-left: 30px;
+    margin-top: 10px;
+    padding-top: 3%;
+    height: 500px;
+    width: 1800px;
+}
+.play {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 20px;
+    padding-top: 3%;
+
+}
+.aref {
+    display: inline-block;
+    vertical-align: middle;
+    font-size: 18px;
+    margin-left: 30px;
+    margin-top: 20px;
+    padding-top: 3%;
+
+}
+article {
+    text-align: center;
+    margin-left: 30px;
+}
+article a {
+    text-decoration: none;
+    color: #0c023f;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+}
+.ultimafoto img {
+       margin-left: 30px;
+    margin-top: 10px;
+    padding-top: 3%;
+    height: 500px;
+    width: 1800px;
+}
+
+
+.par {
+    display: inline-block;
+    margin-left: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+.par2 {
+        display: inline-block;
+    margin-left: 30px;
+    font-size: 18px;
+    text-align: center;
+}
+#lastsec {
+    margin-left: 45%;
+    font-weight: 500;
+   
+}
+#lastsec a{
+    text-decoration: none;
+    color: #0c023f;
+    font-weight: 700;
+}
+ .navbarfine
+{
+    text-align: center;
+    color: white;
+    background-color: #232F3E;
+    margin-top: 30px;
+    padding:10px;
+    padding-right: 9px;
+    margin-left: 0px;
+    margin-right: 0px;
+    width: 1800px;
+}
+.navbarfine a {
+    color: white;
+}
+
+footer
+{
+    height:40px;
+background-color: #02162a;
+padding-left:10px;
+margin-top: 0;
+padding-bottom: 15px;
+width: 1800px;
+
+}
+footer img{
+    margin-top: 4px;
+    padding: 2px 8px 0px 6px;
+    height: 50px;
+margin-left: 48%;
+}
+    
+
+
